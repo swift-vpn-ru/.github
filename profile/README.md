@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="assets/top-waves-dark.svg" width="100%" alt="Swift: VPN для Mac, iPhone и Windows">
+  <img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/top-waves-dark.svg" width="100%" alt="Swift: VPN для Mac, iPhone и Windows">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="assets/link-new-ru-dark.svg" width="123" alt="Что нового"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="assets/link-support-ru-dark.svg" width="128" alt="Поддержка"></a>&nbsp;<a href="https://github.com/swift-vpn"><img src="assets/link-en-dark.svg" width="91" alt="English"></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-new-ru-dark.svg" width="123" alt="Что нового"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-support-ru-dark.svg" width="128" alt="Поддержка"></a>&nbsp;<a href="https://github.com/swift-vpn"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-en-dark.svg" width="91" alt="English"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift.dmg"><picture><source media="(max-width: 600px)" srcset="assets/download-mac-ru-phone-dark.png"><img src="assets/download-mac-ru-dark.png" width="33.3%" alt="Скачать для Mac: macOS 26, Apple Silicon"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa"><picture><source media="(max-width: 600px)" srcset="assets/download-iphone-ru-phone-dark.png"><img src="assets/download-iphone-ru-dark.png" width="33.3%" alt="Скачать для iPhone: iOS 26"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(max-width: 600px)" srcset="assets/download-windows-ru-phone-dark.png"><img src="assets/download-windows-ru-dark.png" width="33.3%" alt="Скачать для Windows 11"></picture></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift.dmg"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-mac-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-mac-ru-dark.png" width="33.3%" alt="Скачать для Mac: macOS 26, Apple Silicon"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-iphone-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-iphone-ru-dark.png" width="33.3%" alt="Скачать для iPhone: iOS 26"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-windows-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/download-windows-ru-dark.png" width="33.3%" alt="Скачать для Windows 11"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/devices-account-ru-phone-dark.png"><img src="assets/devices-account-ru-dark.png" width="100%" alt="Один Swift. Один аккаунт. Одни настройки. Подписки и настройки одинаковы на Mac, iPhone и Windows."></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/devices-account-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/devices-account-ru-dark.png" width="100%" alt="Один Swift. Один аккаунт. Одни настройки. Подписки и настройки одинаковы на Mac, iPhone и Windows."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/live-phone-dark.svg"><img src="assets/live-same-dark.svg" width="100%" alt="Птица: одно нажатие, и VPN включён"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/live-phone-dark.svg"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/live-same-dark.svg" width="100%" alt="Птица: одно нажатие, и VPN включён"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/fastest-ru-phone-dark.png"><img src="assets/fastest-ru-dark.png" width="100%" alt="Всегда самый быстрый сервер: нажмите на молнию один раз, дальше Swift сам"></picture>
-  <img src="assets/sites-ru-dark.png" width="50%" alt="Только там, где нужно: у каждого сайта свой путь"><img src="assets/account-ru-dark.png" width="50%" alt="Один аккаунт: на всех устройствах одно и то же">
-  <picture><source media="(max-width: 600px)" srcset="assets/traffic-ru-phone-dark.png"><img src="assets/traffic-live-ru-dark.svg" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/fastest-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/fastest-ru-dark.png" width="100%" alt="Всегда самый быстрый сервер: нажмите на молнию один раз, дальше Swift сам"></picture>
+  <img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/sites-ru-dark.png" width="50%" alt="Только там, где нужно: у каждого сайта свой путь"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/account-ru-dark.png" width="50%" alt="Один аккаунт: на всех устройствах одно и то же">
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-live-ru-dark.svg" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
 </p>
 
 <details>
