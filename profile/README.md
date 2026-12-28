@@ -21,7 +21,7 @@
 <p align="center">
   <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/fastest-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/fastest-ru-dark.png" width="100%" alt="Всегда самый быстрый сервер: нажмите на молнию один раз, дальше Swift сам"></picture>
   <img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/sites-ru-dark.png" width="50%" alt="Только там, где нужно: у каждого сайта свой путь"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/account-ru-dark.png" width="50%" alt="Один аккаунт: на всех устройствах одно и то же">
-  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-ru-phone-dark.png"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-live-ru-dark.svg" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-live-ru-phone-dark.svg"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/traffic-live-ru-dark.svg" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
 </p>
 
 <details>
