@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/devices-title-ru-phone-dark.png"><img src="assets/devices-title-ru-dark.png" width="100%" alt="Один Swift на всех устройствах: Mac, iPhone и Windows"></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/devices-title-ru-phone-dark.png"><img src="assets/devices-title-ru-dark.png" width="100%" alt="Один Swift. Один аккаунт. Одни настройки. Подписки и настройки одинаковы на Mac, iPhone и Windows."></picture>
 </p>
 
 <p align="center">
