@@ -21,7 +21,7 @@
 <p align="center">
   <picture><source media="(max-width: 600px)" srcset="assets/fastest-ru-phone-dark.png"><img src="assets/fastest-ru-dark.png" width="100%" alt="Всегда самый быстрый сервер: нажмите на молнию один раз, дальше Swift сам"></picture>
   <img src="assets/sites-ru-dark.png" width="50%" alt="Только там, где нужно: у каждого сайта свой путь"><img src="assets/account-ru-dark.png" width="50%" alt="Один аккаунт: на всех устройствах одно и то же">
-  <picture><source media="(max-width: 600px)" srcset="assets/traffic-ru-phone-dark.png"><img src="assets/traffic-ru-dark.png" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/traffic-ru-phone-dark.png"><img src="assets/traffic-live-dark.svg" width="100%" alt="Трафик как на ладони: через VPN и напрямую, за день, неделю или год"></picture>
 </p>
 
 <details>
