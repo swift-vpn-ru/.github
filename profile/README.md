@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-new-ru-dark.svg" width="123" alt="Что нового"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-support-ru-dark.svg" width="128" alt="Поддержка"></a>&nbsp;<a href="https://github.com/swift-vpn"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-en-dark.svg" width="91" alt="English"></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-new-ru-dark.svg" width="123" alt="Что нового"></a>&nbsp;<a href="https://t.me/swift_vpn17"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-channel-ru-dark.svg" width="159" alt="Telegram-канал"></a>&nbsp;<a href="https://t.me/swift_support17"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-support-ru-dark.svg" width="128" alt="Поддержка"></a>&nbsp;<a href="https://github.com/swift-vpn"><img src="https://raw.githubusercontent.com/swift-vpn-ru/.github/main/profile/assets/link-en-dark.svg" width="91" alt="English"></a>
 </p>
 
 <p align="center">
@@ -103,5 +103,5 @@ Swift-iOS-unsigned.ipa можно подписать таким же профи�
 <hr>
 
 <p align="center">
-  <sub>Swift бесплатный. Спасибо <a href="https://github.com/SagerNet/sing-box">sing-box</a> (GPL-3.0) и <a href="https://github.com/XTLS/Xray-core">Xray-core</a> (MPL-2.0)<br>Вопросы и идеи: <a href="mailto:swiftsupport17@gmail.com">swiftsupport17@gmail.com</a></sub>
+  <sub>Swift бесплатный. Спасибо <a href="https://github.com/SagerNet/sing-box">sing-box</a> (GPL-3.0) и <a href="https://github.com/XTLS/Xray-core">Xray-core</a> (MPL-2.0)<br>Вопросы и идеи: <a href="https://t.me/swift_support17">@swift_support17</a> · <a href="mailto:swiftsupport17@gmail.com">swiftsupport17@gmail.com</a></sub>
 </p>
